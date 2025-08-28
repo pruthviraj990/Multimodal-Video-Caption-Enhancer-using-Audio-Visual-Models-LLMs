@@ -1,0 +1,11 @@
+runtime:
+  device: "auto"
+models:
+  asr: "auto"
+  diarization: "auto"
+  vision: "auto"
+  llm: "openai"
+style:
+  default_styles: ["professional","humorous","poetic","casual","dramatic"]
+openai:
+  model: "gpt-4o-mini"

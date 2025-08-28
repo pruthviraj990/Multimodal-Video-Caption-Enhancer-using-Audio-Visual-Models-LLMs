@@ -1,0 +1,12 @@
+fastapi==0.100.0
+uvicorn[standard]==0.22.0
+pydantic==2.5.1
+python-multipart==0.0.6
+numpy==1.26.4
+soundfile==0.12.1
+torch==2.2.2
+torchaudio==2.2.2
+srt==3.5.3
+jiwer==2.4.0
+aiofiles==23.1.0
+requests==2.31.0
